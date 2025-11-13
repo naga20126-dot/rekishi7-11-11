@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>簡潔版：戦後文化史の重要ポイント</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* ベースデザイン: 落ち着いた色合い (サンドベージュ、シックなネイビー) */
+        body {
+            font-family: 'Noto Sans JP', 'Inter', sans-serif;
+            background-color: #f7f3ed; /* サンドベージュ */
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        /* ヘッダー: シックな青と白 */
+        .header-main {
+            background-color: #ffffff;
+            border-bottom: 5px solid #2f4f4f; /* 落ち着いたダークグリーン */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease-in-out;
+        }
+
+        /* カードのベーススタイル */
+        .history-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 1.75rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08); /* 影も控えめに */
+            transition: box-shadow 0.3s ease-in-out;
+            position: relative;
+        }
+        .history-card:hover {
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        /* セクションタイトル: 落ち着いたダークブルー */
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2f4f4f; /* ダークグリーン */
+            border-bottom: 1px solid #dcdcdc;
+            padding-bottom: 0.75rem;
+            margin-bottom: 2rem;
+        }
+
+        /* キーワード強調: 落ち着いた青系統 */
+        .key-point {
+            font-weight: 800;
+            color: #1e3a8a; /* 落ち着いたネイビーブルー */
+            font-size: 1.05rem;
+            background-color: #eff6ff; /* 薄い背景色で区別 */
+            padding: 2px 4px;
+            border-radius: 4px;
+        }
+
+        /* 豆知識ボックス (TRIVIA BOX) のスタイル */
+        .trivia-box {
+            background-color: #fefce8; /* Yellow-50 */
+            border: 1px dashed #ca8a04;
+            padding: 1rem;
+            margin-top: 2rem;
+            border-radius: 8px;
+            font-size: 0.95rem;
+        }
+        .trivia-title {
+            font-weight: 700;
+            color: #a16207; /* Yellow-800 */
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+        
+        .card-icon {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.75rem;
+            font-size: 3rem;
+            opacity: 0.08;
+            pointer-events: none; /* クリック無効化 */
+        }
+
+        /* --- クイズ専用スタイル --- */
+        .quiz-container {
+            background-color: #ffffff;
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        .answer-button {
+            transition: background-color 0.2s, transform 0.1s, box-shadow 0.2s;
+            background-color: #e5e7eb; /* Gray-200 */
+            color: #1e293b;
+            border: 2px solid #d1d5db;
+        }
+        .answer-button:hover:not(:disabled) {
+            background-color: #d1d5db; /* Gray-300 */
+            transform: translateY(-1px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* 正解・不正解時のスタイル */
+        .correct {
+            background-color: #38761d !important; /* 落ち着いた緑 */
+            color: white !important;
+            border-color: #2e6018 !important;
+            box-shadow: none;
+        }
+        .wrong {
+            background-color: #cc0000 !important; /* 落ち着いた赤 */
+            color: white !important;
+            border-color: #a30000 !important;
+            box-shadow: none;
+        }
+        .feedback-correct {
+            color: #38761d;
+        }
+        .feedback-wrong {
+            color: #cc0000;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ヘッダー -->
+    <header class="header-main sticky top-0 z-10">
+        <div class="container mx-auto px-4 py-4 text-center">
+            <h1 class="text-3xl font-bold text-[#2f4f4f]">
+                戦後文化史：ポイント速習
+            </h1>
+            <p class="text-gray-500 mt-1">共通テストレベルの確認クイズ付き</p>
+        </div>
+    </header>
+
+    <!-- メインコンテンツ (省略なし) -->
+    <main class="container mx-auto p-4 sm:p-8 max-w-4xl mt-8">
+
+        <!-- 5. 戦時下の文化 -->
+        <section id="wartime">
+            <h2 class="section-title">5. 戦時下の文化 (1937年〜1945年)</h2>
+            
+            <div class="history-card border-l-4 border-gray-500">
+                <div class="card-icon">🇯🇵</div>
+                <h3 class="text-xl font-bold mb-3 text-gray-700">国家による統制の徹底</h3>
+                <p class="text-gray-700 mb-4 text-base">
+                    政府は戦争を続けるため、<span class="key-point">言論・思想の自由を完全に停止</span>しました。戦争を批判するものは全て禁止。
+                </p>
+                <div class="mt-4 text-sm bg-gray-50 p-3 rounded border-t border-gray-200">
+                    <strong class="font-bold text-gray-600">文学：</strong> 戦争に協力する<span class="font-bold">「戦意高揚」</span>作品のみ許可。<span class="key-point">火野葦平</span>『麦と兵隊』が有名。
+                </div>
+
+                <!-- 豆知識 (TRIVIA BOX) -->
+                <div class="trivia-box">
+                    <div class="trivia-title">💡 豆知識：国民学校の裏側</div>
+                    <p>
+                        1941年に誕生した<span class="font-bold">国民学校</span>は、従来の「小学校」から名称が変わっただけでなく、「青年学校」などを統合し、初等教育から高等教育まで一貫して<span class="key-point">「皇国民（天皇のための国民）」</span>育成を目的とした教育体系に再編されました。
+                    </p>
+                </div>
+                <!-- 豆知識終わり -->
+            </div>
+
+            <div class="history-card border-l-4 border-gray-500">
+                <div class="card-icon">📚</div>
+                <h3 class="text-xl font-bold mb-3 text-gray-700">教育の変化</h3>
+                <p class="text-gray-700 text-base">
+                    小学校は<span class="key-point">国民学校</span>（1941年）に改名され、教育の目的が<span class="key-point">「天皇のための国民」</span>を育てることに統一されました。
+                </p>
+            </div>
+        </section>
+        
+        <div class="w-full h-px bg-gray-300 my-12"></div>
+
+        <!-- 6. 占領期の文化 -->
+        <section id="occupation">
+            <h2 class="section-title">6. 占領期の文化 (1945年〜1952年)</h2>
+            
+            <div class="history-card border-l-4 border-blue-500">
+                <div class="card-icon">🕊️</div>
+                <h3 class="text-xl font-bold mb-3 text-blue-700">民主化と自由な学問</h3>
+                <p class="text-gray-700 mb-4 text-base">
+                    GHQの指示で日本の<span class="key-point">民主主義教育</span>が進みました。戦時中に禁止されていた<span class="key-point">マルクス主義</span>などの思想研究も活発化。
+                </p>
+                <div class="mt-4 text-sm bg-blue-50 p-3 rounded border-t border-blue-200">
+                    <strong class="font-bold text-blue-600">重要人物：</strong> <span class="key-point">丸山眞男</span>（日本の政治思想史研究で戦後民主主義を支えた）
+                </div>
+            </div>
+
+            <div class="history-card border-l-4 border-blue-500">
+                <div class="card-icon">🎭</div>
+                <h3 class="text-xl font-bold mb-3 text-blue-700">戦後文学の誕生</h3>
+                <p class="text-gray-700 text-base">
+                    戦争で壊れた社会の中で、人間の<span class="key-point">絶望や虚無感</span>を表現する文学が登場。
+                </p>
+                <ul class="list-disc list-inside ml-4 mt-3 space-y-2 text-sm text-gray-700">
+                    <li><strong class="font-bold">無頼派：</strong> <span class="key-point">太宰治</span>（『斜陽』など）</li>
+                    <li><strong class="font-bold">戦後派：</strong> <span class="key-point">大岡昇平</span>（『俘虜記』など）</li>
+                </ul>
+
+                <!-- 豆知識 (TRIVIA BOX) -->
+                <div class="trivia-box">
+                    <div class="trivia-title">💡 豆知識：『斜陽』が生んだ言葉</div>
+                    <p>
+                        太宰治の小説『斜陽』は、戦後、没落していく旧華族（上流階級）の様子を描き、大ベストセラーになりました。この小説にちなんで、没落した貴族や特権階級の人々を<span class="key-point font-bold">「斜陽族」</span>と呼ぶ流行語が生まれました。
+                    </p>
+                </div>
+                <!-- 豆知識終わり -->
+            </div>
+            
+            <div class="history-card border-l-4 border-blue-500">
+                <div class="card-icon">🎬</div>
+                <h3 class="text-xl font-bold mb-3 text-blue-700">映画・漫画の躍進</h3>
+                <p class="text-gray-700 text-base">
+                    映画では<span class="key-point">黒澤明</span>が『羅生門』でヴェネツィア国際映画祭のグランプリを受賞し、国際的に評価されました。漫画では<span class="key-point">手塚治虫</span>が登場。
+                </p>
+                <p class="text-xs text-gray-400 mt-2">（1950年に金閣寺が焼失したことがきっかけで文化財保護法が制定されています。）</p>
+            </div>
+        </section>
+
+        <div class="w-full h-px bg-gray-300 my-12"></div>
+
+        <!-- 7. 高度経済成長 -->
+        <section id="high-growth">
+            <h2 class="section-title">7. 高度経済成長 (1950年代後半〜1973年)</h2>
+            
+            <div class="history-card border-l-4 border-green-700">
+                <div class="card-icon">🏠</div>
+                <h3 class="text-xl font-bold mb-3 text-green-700">豊かな生活のシンボル</h3>
+                <p class="text-gray-700 mb-4 text-base">
+                    給料が急増し、国民の消費生活が豊かになりました。生活水準を表す「三種の神器」や「3C」が流行語に。
+                </p>
+                <div class="grid grid-cols-2 gap-3 text-center mt-4 text-sm">
+                    <div class="p-3 border rounded border-green-300 bg-green-50">
+                        <strong class="font-bold text-green-800 block">50年代: 三種の神器</strong>
+                        <p class="mt-1 text-gray-700"><span class="key-point">テレビ, 洗濯機, 冷蔵庫</span></p>
+                    </div>
+                    <div class="p-3 border rounded border-green-300 bg-green-50">
+                        <strong class="font-bold text-green-800 block">60年代: 3C</strong>
+                        <p class="mt-1 text-gray-700"><span class="key-point">カラーテレビ, クーラー, 自動車</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="history-card border-l-4 border-green-700">
+                <div class="card-icon">🏙️</div>
+                <h3 class="text-xl font-bold mb-3 text-green-700">社会構造と問題点</h3>
+                <p class="text-gray-700 text-base">
+                    経済発展に伴う社会の変化と、解決すべき問題が発生しました。
+                </p>
+                <ul class="list-disc list-inside ml-4 mt-3 space-y-2 text-sm text-gray-700">
+                    <li><strong class="font-bold">環境問題：</strong> 工場の排出物による<span class="key-point">四大公害病</span>（水俣病など）が発生。</li>
+                    <li><strong class="font-bold">人口移動：</strong> 地方から都市へ人が集まり、<span class="key-point">過密・過疎</span>が深刻化。</li>
+                    <li><strong class="font-bold">家族形態：</strong> <span class="key-point">核家族</span>化が一般的に。</li>
+                </ul>
+                
+                <!-- 豆知識 (TRIVIA BOX) -->
+                <div class="trivia-box">
+                    <div class="trivia-title">💡 豆知識：新幹線と「夢の超特急」</div>
+                    <p>
+                        高度経済成長のシンボルである東海道新幹線（1964年開業）は、当時の技術の粋を集めた<span class="key-point">「夢の超特急」</span>と呼ばれ、日本の経済力を世界に示しました。この開業は、東京オリンピック開催と並び、復興の完了を象徴する出来事でした。
+                    </p>
+                </div>
+                <!-- 豆知識終わり -->
+            </div>
+        </section>
+
+        <div class="w-full h-px bg-gray-400 my-16"></div>
+
+        <!-- 8. 確認クイズセクション -->
+        <section id="quiz-section">
+            <h2 class="section-title text-center">8. 共通テストレベル確認クイズ</h2>
+            
+            <div class="quiz-container max-w-2xl mx-auto" id="quiz-container">
+                <h1 class="text-2xl font-bold text-[#1e293b] mb-6 text-center">戦後文化史チェック</h1>
+
+                <!-- 進捗表示 -->
+                <p class="text-sm font-medium mb-4 text-[#2f4f4f]" id="progress-text">
+                    問題 1 / 4
+                </p>
+
+                <!-- 問題文 -->
+                <div class="bg-gray-100 p-4 rounded-xl mb-6 shadow-inner">
+                    <p class="text-lg font-semibold text-gray-800" id="question-text">
+                        ここに問題文が入ります。
+                    </p>
+                </div>
+                
+                <!-- 回答ボタン群 -->
+                <div class="space-y-4" id="answers-container">
+                    <!-- ボタンがここに挿入されます -->
+                </div>
+
+                <!-- 結果表示と次の問題ボタン -->
+                <div class="mt-6 border-t pt-4 flex flex-col sm:flex-row justify-between items-center hidden" id="feedback-area">
+                    <div id="feedback-message" class="text-xl font-bold mb-3 sm:mb-0"></div>
+                    <button id="next-button" class="px-6 py-3 bg-[#2f4f4f] text-white font-semibold rounded-lg shadow-md hover:bg-[#4f6f6f] disabled:opacity-50 w-full sm:w-auto" disabled>
+                        次の問題へ
+                    </button>
+                </div>
+
+                <!-- 最終結果表示 -->
+                <div class="mt-6 hidden" id="final-results">
+                    <h2 class="text-2xl font-bold text-center text-[#2f4f4f] mb-4">クイズ終了！お疲れ様でした！</h2>
+                    <p class="text-xl text-center text-gray-700" id="final-score"></p>
+                    <button onclick="restartQuiz()" class="w-full mt-6 py-3 bg-[#1e3a8a] text-white font-semibold rounded-lg shadow-lg hover:bg-[#284a9e]">
+                        もう一度挑戦する
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <script>
+        // 共通テストレベルのクイズデータ
+        const quizData = [
+            {
+                question: "1940年代前半、戦争遂行のため言論・思想の統制を厳しくした政策に関連し、「戦意高揚」を目的とした文学作品として最も適切なものはどれですか？",
+                options: ["『斜陽』(太宰治)", "『雪国』(川端康成)", "『麦と兵隊』(火野葦平)", "『太陽の季節』(石原慎太郎)"],
+                answerIndex: 2 // 『麦と兵隊』(火野葦平) - 戦意高揚の作品
+            },
+            {
+                question: "占領期に生まれた戦後文学（無頼派・戦後派）の表現の特徴を最もよく表しているものは？",
+                options: [
+                    "華麗な王朝文化への回帰と賛美", 
+                    "戦前の体制を肯定し、明るい未来を強調", 
+                    "人間の絶望、虚無感、非合理的な側面を追求", 
+                    "自然主義的な克己と精神の修養"
+                ],
+                answerIndex: 2 // 人間の絶望、虚無感、非合理的な側面を追求
+            },
+            {
+                question: "高度経済成長期に発生した社会問題のうち、「核家族化」の進行と最も深く関連して深刻化した問題はどれですか？",
+                options: [
+                    "公害病（水俣病など）の発生", 
+                    "大都市圏の交通渋滞", 
+                    "地方からの人口流出", 
+                    "老年層の孤立や地域のつながりの希薄化"
+                ],
+                answerIndex: 3 // 老年層の孤立や地域のつながりの希薄化
+            },
+            {
+                question: "1950年代の「三種の神器」と1960年代の「3C」の変化から読み取れる、国民の消費生活の最も大きな変化は？",
+                options: [
+                    "食料自給率の急速な向上", 
+                    "家電製品から耐久消費財への需要の中心の移行", 
+                    "都市部から農村部への人口回帰", 
+                    "女性の社会進出率の急激な低下"
+                ],
+                answerIndex: 1 // 家電製品から耐久消費財への需要の中心の移行
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let score = 0;
+        let answered = false;
+
+        const questionText = document.getElementById('question-text');
+        const answersContainer = document.getElementById('answers-container');
+        const progressText = document.getElementById('progress-text');
+        const feedbackArea = document.getElementById('feedback-area');
+        const feedbackMessage = document.getElementById('feedback-message');
+        const nextButton = document.getElementById('next-button');
+        const finalResults = document.getElementById('final-results');
+        const finalScore = document.getElementById('final-score');
+        const quizContainer = document.getElementById('quiz-container');
+
+        /**
+         * クイズを初期化し、現在の問題を表示します。
+         */
+        function loadQuiz() {
+            if (currentQuestionIndex >= quizData.length) {
+                showResults();
+                return;
+            }
+
+            answered = false;
+            feedbackArea.classList.add('hidden');
+            nextButton.disabled = true;
+            answersContainer.innerHTML = '';
+            
+            const currentQuiz = quizData[currentQuestionIndex];
+            
+            // 進捗の更新
+            progressText.textContent = `問題 ${currentQuestionIndex + 1} / ${quizData.length}`;
+
+            // 問題文の表示
+            questionText.textContent = currentQuiz.question;
+
+            // 回答ボタンの生成
+            currentQuiz.options.forEach((option, index) => {
+                const button = document.createElement('button');
+                button.textContent = option;
+                button.classList.add(
+                    'answer-button',
+                    'w-full', 'p-3', 'text-left', 
+                    'font-medium', 'rounded-lg', 'shadow-sm'
+                );
+                // クリックイベントハンドラを設定
+                button.addEventListener('click', () => checkAnswer(index, button));
+                answersContainer.appendChild(button);
+            });
+        }
+
+        /**
+         * 回答が正しいかチェックし、UIを更新します。
+         * @param {number} selectedIndex - ユーザーが選んだ選択肢のインデックス
+         * @param {HTMLElement} selectedButton - ユーザーがクリックしたボタン要素
+         */
+        function checkAnswer(selectedIndex, selectedButton) {
+            if (answered) return;
+            answered = true;
+            
+            const currentQuiz = quizData[currentQuestionIndex];
+            const isCorrect = selectedIndex === currentQuiz.answerIndex;
+            const buttons = answersContainer.querySelectorAll('.answer-button');
+
+            // すべてのボタンを無効化
+            buttons.forEach(btn => btn.disabled = true);
+            
+            // 正解のボタンを強調
+            const correctAnswerButton = buttons[currentQuiz.answerIndex];
+            correctAnswerButton.classList.add('correct');
+            
+            if (isCorrect) {
+                score++;
+                selectedButton.classList.remove('answer-button', 'bg-gray-100', 'border-gray-300'); // 標準ボタンのスタイルを削除
+                feedbackMessage.textContent = "✅ 正解です！思考力もバッチリですね。";
+                feedbackMessage.classList.remove('feedback-wrong');
+                feedbackMessage.classList.add('feedback-correct');
+            } else {
+                // 不正解のボタンを強調
+                selectedButton.classList.add('wrong');
+                feedbackMessage.textContent = `❌ 不正解... 正解は ${currentQuiz.options[currentQuiz.answerIndex]} でした。`;
+                feedbackMessage.classList.remove('feedback-correct');
+                feedbackMessage.classList.add('feedback-wrong');
+            }
+
+            // フィードバックエリアを表示し、次の問題へボタンを有効化
+            feedbackArea.classList.remove('hidden');
+            nextButton.disabled = false;
+        }
+
+        /**
+         * 次の問題に進むか、結果表示へ移行します。
+         */
+        function nextQuestion() {
+            currentQuestionIndex++;
+            loadQuiz();
+        }
+
+        /**
+         * 最終結果を表示します。
+         */
+        function showResults() {
+            quizContainer.classList.add('hidden');
+            finalResults.classList.remove('hidden');
+            finalScore.textContent = `${quizData.length}問中 ${score} 問正解しました！`;
+        }
+
+        /**
+         * クイズをリセットして最初からやり直します。
+         */
+        function restartQuiz() {
+            currentQuestionIndex = 0;
+            score = 0;
+            finalResults.classList.add('hidden');
+            quizContainer.classList.remove('hidden');
+            loadQuiz();
+            
+            // スクロールをクイズセクションに移動
+            document.getElementById('quiz-section').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // イベントリスナーの設定
+        nextButton.addEventListener('click', nextQuestion);
+
+        // ページロード時にクイズを開始
+        window.onload = loadQuiz;
+
+    </script>
+
+</body>
+</html>
